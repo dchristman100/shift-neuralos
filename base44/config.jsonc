@@ -1,0 +1,9 @@
+{
+  "name": "ShiFt NeuralOS\u2122",
+  "site": {
+    "installCommand": "npm install",
+    "buildCommand": "npm run build",
+    "serveCommand": "npm run dev",
+    "outputDirectory": "./dist"
+  }
+}
